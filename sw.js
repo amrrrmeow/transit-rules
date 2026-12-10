@@ -1,6 +1,6 @@
 const prefix = 'transit-rules-';
-const cacheName = prefix + '1';
-const shell = ['./index.html', './style.css', './rules.js', './app.js', './manifest.webmanifest', './icon.svg'];
+const cacheName = prefix + '2';
+const shell = ['./index.html', './style.css', './rules.js', './TRANSIT_RULES.md', './app.js', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(shell.map(url => new Request(url, { cache: 'reload' })))));

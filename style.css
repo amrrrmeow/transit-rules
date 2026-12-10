@@ -79,3 +79,20 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5
   summary { cursor: pointer; min-height: 2.75rem; padding-block: .45rem; }
   .score-row { grid-template-columns: minmax(0, 1fr) 4.8rem 4.4rem; gap: .3rem; }
 }
+
+[hidden] { display: none !important; }
+#setup { background: var(--ivory); padding-inline: clamp(.85rem, 3vw, 2rem); }
+.table-wrap { overflow-x: auto; margin-block: 1.1rem; }
+.table-wrap :is(th,td) { vertical-align: top; }
+.table-wrap td { font-family: inherit; }
+.table-wrap td:nth-child(2):nth-last-child(2), .table-wrap td:last-child { font-variant-numeric: tabular-nums; }
+#faq details { border-top: 1px solid var(--line); padding-block: .35rem; }
+#faq summary { cursor: pointer; min-height: 2.75rem; padding-block: .55rem; font-weight: 600; }
+#faq details p { margin: .2rem 0 .75rem; }
+#calculator button { border: 1px solid var(--green); color: var(--green); background: var(--ivory); font: inherit; cursor: pointer; padding: .5rem .7rem; min-height: 2.75rem; }
+#calculator fieldset > label { display: grid; grid-template-columns: minmax(0, 1fr) minmax(5rem, 8rem); gap: .45rem; align-items: center; margin-block: .6rem; }
+#calculator label :is(input, select) { width: 100%; }
+#calculator .artifact { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .45rem .8rem; margin-block: .65rem; background: #f3eddf; }
+#calculator .artifact label { display: grid; grid-template-columns: minmax(0, 1fr); align-content: end; margin: 0; }
+#calculator .artifact button { justify-self: start; align-self: end; }
+#calculator .total { margin-bottom: 0; }

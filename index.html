@@ -45,7 +45,6 @@
       <section id="rules">
         <p class="eyebrow">Книга правил</p>
         <h2>Правила игры</h2>
-        <p class="notice">Рабочая редакция. Тарифы, действия и часть условий требуют сверки с финальными материалами.</p>
         <div role="search">
           <label for="query">Поиск по правилам</label>
           <input type="search" id="query" placeholder="Например, электронное разрешение">
@@ -53,36 +52,24 @@
         </div>
         <nav class="compact" aria-label="Оглавление на смартфоне"><details><summary>Оглавление</summary><ul id="mobile-contents"></ul></details></nav>
       </section>
-      <div id="chapters"></div>
       <section id="reference">
         <h2>Быстрый справочник</h2>
-        <h3>Начало нового месяца</h3>
-        <ol id="month-checklist"></ol>
-        <table>
-          <caption>Ресурсы и победные очки</caption>
-          <thead><tr><th scope="col">Показатель</th><th scope="col">Значение</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Стартовый капитал</th><td>20 VIAR</td></tr>
-            <tr><th scope="row">Доход за месяц</th><td>4 VIAR</td></tr>
-            <tr><th scope="row">Запас времени в начале месяца</th><td>4 ЕВ</td></tr>
-            <tr><th scope="row">Обычный артефакт</th><td>3 ОП</td></tr>
-            <tr><th scope="row">Уникальный артефакт</th><td>7 ОП</td></tr>
-            <tr><th scope="row">Мировая находка</th><td>4 ОП</td></tr>
-          </tbody>
-        </table>
+        <div id="quick-reference"></div>
       </section>
+      <div id="chapters"></div>
       <section id="calculator">
         <h2>Подсчёт очков</h2>
-        <p>Введите количество артефактов и находок. Очки за экспедиции, достижения и коллекции внесите готовыми суммами после проверки карточек.</p>
+        <p>Добавьте каждый артефакт один раз. Впишите одинаковый номер у предметов одной коллекции. Тематические и географические номера независимы. Очки за экспедиции, достижения и итоговые эффекты введите по карточкам.</p>
         <label for="player-count">Количество игроков</label>
         <select id="player-count"><option>2</option><option>3</option><option>4</option></select>
         <div id="players"></div>
+        <p><a href="#collections">Условия коллекций</a> · <a href="#finish">Правила подсчёта</a></p>
         <p id="standing" role="status"></p>
         <p id="storage-note" hidden>Хранилище браузера недоступно. Результаты сохранятся до закрытия страницы.</p>
       </section>
       <noscript>Для просмотра правил и работы калькулятора включите JavaScript.</noscript>
     </div>
   </main>
-  <footer><span>TRANSIT · WORLD WITHOUT BORDERS</span><a href="#top">В начало</a></footer>
+  <footer><a href="#rules">К оглавлению и поиску</a><span>TRANSIT · WORLD WITHOUT BORDERS</span><a href="#top">В начало</a></footer>
 </body>
 </html>
