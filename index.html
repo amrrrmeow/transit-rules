@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#203b32">
+  <meta name="description" content="Правила настольной игры TRANSIT — World Without Borders.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <title>TRANSIT — World Without Borders</title>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#rules">К правилам</a>
+  <header id="top">
+    <div class="masthead">
+      <a class="wordmark" href="#top">TRANSIT</a>
+      <nav aria-label="Основная навигация">
+        <a href="#rules">Правила</a>
+        <a href="#reference">Справочник</a>
+        <a href="#calculator">Подсчёт очков</a>
+      </nav>
+    </div>
+    <div class="hero">
+      <p class="eyebrow">Настольная игра о путешествиях</p>
+      <h1>TRANSIT</h1>
+      <p class="subtitle" lang="en">World Without Borders</p>
+      <p class="lead">Проложите маршрут через 48 городов, собирайте артефакты и открывайте мир за один игровой год.</p>
+      <div class="actions">
+        <a class="button primary" href="#setup">Начать игру</a>
+        <a class="button" href="#rules">Правила</a>
+        <a class="button" href="#reference">Быстрый справочник</a>
+        <a class="button" href="#calculator">Подсчёт очков</a>
+      </div>
+      <dl class="facts">
+        <div><dt>Игроков</dt><dd>2–4</dd></div>
+        <div><dt>Месяцев</dt><dd>12</dd></div>
+        <div><dt>Макрорегионов</dt><dd>13</dd></div>
+      </dl>
+    </div>
+  </header>
+  <main class="layout">
+    <aside><nav aria-label="Оглавление"><h2>Оглавление</h2><ul id="contents"></ul></nav></aside>
+    <div class="reading">
+      <section id="rules">
+        <p class="eyebrow">Книга правил</p>
+        <h2>Правила игры</h2>
+        <p class="notice">Рабочая редакция. Тарифы, действия и часть условий требуют сверки с финальными материалами.</p>
+        <div role="search">
+          <label for="query">Поиск по правилам</label>
+          <input type="search" id="query" placeholder="Например, электронное разрешение">
+          <div id="results" aria-live="polite"></div>
+        </div>
+        <nav class="compact" aria-label="Оглавление на смартфоне"><details><summary>Оглавление</summary><ul id="mobile-contents"></ul></details></nav>
+      </section>
+      <div id="chapters"></div>
+      <section id="reference">
+        <h2>Быстрый справочник</h2>
+        <h3>Начало нового месяца</h3>
+        <ol id="month-checklist"></ol>
+        <table>
+          <caption>Ресурсы и победные очки</caption>
+          <thead><tr><th scope="col">Показатель</th><th scope="col">Значение</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Стартовый капитал</th><td>20 VIAR</td></tr>
+            <tr><th scope="row">Доход за месяц</th><td>4 VIAR</td></tr>
+            <tr><th scope="row">Запас времени в начале месяца</th><td>4 ЕВ</td></tr>
+            <tr><th scope="row">Обычный артефакт</th><td>3 ОП</td></tr>
+            <tr><th scope="row">Уникальный артефакт</th><td>7 ОП</td></tr>
+            <tr><th scope="row">Мировая находка</th><td>4 ОП</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="calculator">
+        <h2>Подсчёт очков</h2>
+        <p>Введите количество артефактов и находок. Очки за экспедиции, достижения и коллекции внесите готовыми суммами после проверки карточек.</p>
+        <label for="player-count">Количество игроков</label>
+        <select id="player-count"><option>2</option><option>3</option><option>4</option></select>
+        <div id="players"></div>
+        <p id="standing" role="status"></p>
+        <p id="storage-note" hidden>Хранилище браузера недоступно. Результаты сохранятся до закрытия страницы.</p>
+      </section>
+      <noscript>Для просмотра правил и работы калькулятора включите JavaScript.</noscript>
+    </div>
+  </main>
+  <footer><span>TRANSIT · WORLD WITHOUT BORDERS</span><a href="#top">В начало</a></footer>
+</body>
+</html>

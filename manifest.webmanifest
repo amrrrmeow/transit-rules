@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "TRANSIT — World Without Borders",
+  "short_name": "TRANSIT",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fcfaf4",
+  "theme_color": "#203b32",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
